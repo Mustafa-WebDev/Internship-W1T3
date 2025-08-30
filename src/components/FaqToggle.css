@@ -1,0 +1,22 @@
+.slide-toggle {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease-in-out;
+  background: #f9fafb;
+  line-height: 1.6;
+  padding: 5px;
+}
+
+.slide-toggle.open {
+  max-height: 200px;
+}
+
+.faq-container {
+  margin: 5px;
+  max-width: 600px;
+  width: 100%;
+  background: lightgrey;
+  border-radius: 12px;
+  box-shadow: 0 5px 10px rgba(49, 49, 49, 0.1);
+  overflow: hidden;
+}

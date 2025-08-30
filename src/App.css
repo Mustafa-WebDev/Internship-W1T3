@@ -1,0 +1,11 @@
+*{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.faq-header {
+  background: #011027;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 10px;
+}
